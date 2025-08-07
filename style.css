@@ -1,0 +1,89 @@
+.body {
+    color: rgb(255, 255, 255);
+    background: linear-gradient(rgb(115, 221, 240), rgb(174, 114, 202));
+    height: 617px;
+}
+
+.body1 {
+    color: rgb(0, 0, 0);
+    background: linear-gradient(rgb(6, 101, 117), rgb(96, 9, 136));
+    height: 617px;
+}
+
+.main {
+    border: 2px solid #5a5656;
+    border-radius: 15px;
+    padding-bottom: 30px;
+    width: 65%;
+    margin: auto;
+}
+
+.text {
+    text-align: center;
+    font-size: 30px;
+}
+
+#input {
+    text-align: center;
+}
+
+#inp {
+    width: 55%;
+    height: 50px;
+    text-align: center;
+    font-size: 25px;
+    border-radius: 10px;
+    border: 3px solid black;
+    background: linear-gradient(rgb(114, 132, 155), rgb(0, 0, 0));
+    color: white;
+}
+
+#btw {
+    text-align: center;
+    padding-top: 25px;
+}
+
+button.btw {
+    padding: 8px 15px;
+    font-weight: 900;
+    color: white;
+    background: linear-gradient(rgb(18, 111, 173), rgb(0, 0, 0));
+    border: 2px solid black;
+    border-radius: 8px;
+}
+
+#textShow p {
+    text-align: baseline;
+    border: 2px solid grey;
+    padding: 10px 20px;
+    border-radius: 5px;
+    width: 50%;
+    margin: auto;
+}
+
+#textShow {
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+p#para {
+    text-align: center;
+    font-size: 40px;
+}
+.uppercase{
+    text-transform: uppercase;
+}
+.lowercase{
+    text-transform: lowercase;
+}
+.bold{
+    font-weight: bold;
+}
+.italic{
+    font-style: italic;
+}
+.capitalize{
+    text-transform: capitalize;
+}
